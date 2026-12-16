@@ -1,0 +1,11 @@
+{
+  "node": "videocourts-org",
+  "repo": "Constellation25/videocourts-org",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/videocourts-org_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 6,
+  "ts": "2026-12-16T12:58:17Z"
+}
